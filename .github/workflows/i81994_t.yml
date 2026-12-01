@@ -1,0 +1,14 @@
+name: i81994-t
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  ubuntu:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "UBU_OK $(hostname) $(date -u)"
+  sh-prod:
+    runs-on: [self-hosted, wm-org-prod]
+    steps:
+      - run: echo "SH_PROD_OK $(hostname)"
