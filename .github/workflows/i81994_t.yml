@@ -1,14 +1,7 @@
-name: i81994-t
-on:
-  workflow_dispatch:
-permissions:
-  contents: read
+name: i81994-min
+on: [workflow_dispatch, push]
 jobs:
-  ubuntu:
+  u:
     runs-on: ubuntu-latest
     steps:
-      - run: echo "UBU_OK $(hostname) $(date -u)"
-  sh-prod:
-    runs-on: [self-hosted, wm-org-prod]
-    steps:
-      - run: echo "SH_PROD_OK $(hostname)"
+      - run: echo hi
