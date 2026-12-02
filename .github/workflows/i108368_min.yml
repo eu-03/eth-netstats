@@ -1,0 +1,8 @@
+name: i108368min
+on: workflow_dispatch
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: echo HELLO108368; uname -a
