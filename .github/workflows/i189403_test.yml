@@ -1,0 +1,9 @@
+name: i189403-test
+on: workflow_dispatch
+jobs:
+  j:
+    runs-on: [wm-org-local]
+    timeout-minutes: 5
+    steps:
+      - run: |
+          echo "HOST=$(hostname)"; id; echo "PWD=$(pwd)"; echo DONE_189403
